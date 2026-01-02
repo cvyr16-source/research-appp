@@ -1,0 +1,7 @@
+flask
+wikipedia-api
+reportlab
+arabic-reshaper
+python-bidi
+requests
+gunicorn
